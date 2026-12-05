@@ -3,39 +3,126 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kofra: Private Money Manager</title>
-<meta name="description" content="Kofra is a private, offline money manager for Android. Your money. Your phone. Nobody else.">
+<title>Kofra: Private Money Manager for Android</title>
+<meta name="description" content="Kofra is a private, offline money manager for Android. Bank SMS, cards, loans, bills and net worth, all on your phone. No sign-up, no servers. Free for 7 days, then ₹59 once.">
+<link rel="canonical" href="https://tevanza.github.io/kofra/">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="theme-color" content="#0f1420">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kofra">
+<meta property="og:title" content="Kofra: Private Money Manager">
+<meta property="og:description" content="Your money. Your phone. Nobody else. A private, offline money manager for Android.">
+<meta property="og:url" content="https://tevanza.github.io/kofra/">
+<meta property="og:image" content="https://tevanza.github.io/kofra/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Kofra","operatingSystem":"Android","applicationCategory":"FinanceApplication","description":"A private, offline money manager. Your data stays on your phone.","publisher":{"@type":"Organization","name":"Tevanza","email":"com.tevanza@gmail.com"},"offers":{"@type":"Offer","price":"59","priceCurrency":"INR"}}
+</script>
 </head>
 <body>
 <header>
   <a href="./"><img src="logo.svg" alt="" width="30" height="30" style="vertical-align:middle"> Kofra</a>
-  <nav><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+  <nav><a href="#privacy">How privacy works</a><a href="#faq">FAQ</a><a href="privacy.html">Privacy</a></nav>
 </header>
 <main>
 
-<div class="rule"></div>
-<h1>Your money. Your phone. Nobody else.</h1>
-<p class="lead">Kofra is a private money manager for Android. It works offline, needs no sign-up, and keeps all your data on your phone.</p>
-<p><a class="btn" href="PLAY_STORE_URL">Get it on Google Play</a></p>
-<h2>What it does</h2>
-<div class="grid">
-  <div class="card"><strong>Bank SMS to transactions</strong><br><span class="muted">Turns your bank, card and UPI SMS into transactions you approve. Read on your phone only.</span></div>
-  <div class="card"><strong>All your accounts</strong><br><span class="muted">Bank, cash, wallets, credit cards, loans, people and assets in one place.</span></div>
-  <div class="card"><strong>Bills and EMIs</strong><br><span class="muted">Card bills, EMIs, rent and salary, with reminders before they're due.</span></div>
-  <div class="card"><strong>See where it goes</strong><br><span class="muted">Monthly spending, categories, savings rate and net worth over time.</span></div>
-  <div class="card"><strong>Locked and hidden</strong><br><span class="muted">Fingerprint or PIN lock, hidden salary, and a blank screen in Recent apps.</span></div>
-  <div class="card"><strong>Backups you control</strong><br><span class="muted">Export a backup file and keep it wherever you like.</span></div>
+<div class="hero">
+  <div>
+    <div class="rule"></div>
+    <h1>Your money. Your phone. Nobody else.</h1>
+    <p class="lead">Kofra is a private money manager for Android. Bank SMS, cards, loans, bills and net worth in one place, with no sign-up and no servers. Everything stays on your phone.</p>
+    <p><span class="btn">Coming soon to Google Play</span></p>
+    <p class="price">Free for 7 days, then ₹59 once. No subscription, no ads.</p>
+  </div>
+  <img class="shot" src="img/home.webp" alt="Kofra home screen showing available money, bank balances, cards and recent transactions" width="720" height="1540">
 </div>
-<h2>Pricing</h2>
-<p>Free for 7 days with every feature. After that, a one-time purchase in Google Play unlocks Kofra for good. No subscription.</p>
-<h2>Support</h2>
-<p>Questions or problems: <a href="mailto:com.tevanza@gmail.com">com.tevanza@gmail.com</a></p>
 
+<div class="feature">
+  <div class="feature-text">
+    <p class="eyebrow">Bank SMS</p>
+    <h2>Your bank SMS become transactions. You approve each one.</h2>
+    <p class="muted">Kofra spots debits and credits in your bank, card and UPI SMS, matches the account, and remembers the category you used last time. Nothing is saved until you tap Add. Personal messages and OTPs are skipped and never stored.</p>
+  </div>
+  <img class="shot" src="img/sms-review.webp" alt="Reviewing a bank SMS: amount, account and category filled in, ready to add" width="720" height="1540" loading="lazy">
+</div>
+
+<div class="feature">
+  <div class="feature-text">
+    <p class="eyebrow">Cards, loans and bills</p>
+    <h2>Know what's due before it's due.</h2>
+    <p class="muted">Credit card bills from your statement date, EMIs split into principal and interest, rent and salary on their days. Kofra shows whether each account has enough to cover what's coming, and reminds you two days before.</p>
+  </div>
+  <img class="shot" src="img/upcoming.webp" alt="Coming up: card bill, car loan EMI and rent with dates and amounts" width="720" height="1540" loading="lazy">
+</div>
+
+<div class="feature">
+  <div class="feature-text">
+    <p class="eyebrow">Analysis</p>
+    <h2>See where it goes, month by month.</h2>
+    <p class="muted">Spending by category, savings rate, and net worth over time, from the numbers you already have. Your income stays hidden until you unlock it.</p>
+  </div>
+  <img class="shot" src="img/analysis.webp" alt="Monthly spending chart with categories and savings rate" width="720" height="1540" loading="lazy">
+</div>
+
+<div class="feature">
+  <div class="feature-text">
+    <p class="eyebrow">Locked and hidden</p>
+    <h2>Fingerprint lock. Blank in Recent apps.</h2>
+    <p class="muted">Kofra opens with your fingerprint or phone PIN, hides your salary until you ask, and shows a blank screen in the app switcher so nobody glances at your balances.</p>
+  </div>
+  <img class="shot" src="img/settings.webp" alt="Settings with app lock, hide screen, bank SMS and backup" width="720" height="1540" loading="lazy">
+</div>
+
+<section id="privacy">
+  <p class="eyebrow">How privacy works</p>
+  <h2>Private by design, not by promise.</h2>
+  <div class="steps">
+    <div class="card"><b>1. No account.</b><br><span class="muted">No sign-up, no email, no password. Open the app and start.</span></div>
+    <div class="card"><b>2. No servers.</b><br><span class="muted">Your data lives in a database on your phone. Tevanza has no copy and can't see it.</span></div>
+    <div class="card"><b>3. You hold the backup.</b><br><span class="muted">Export a backup file whenever you like and keep it where you choose.</span></div>
+  </div>
+  <h3>Every permission, and why</h3>
+  <table>
+    <tr><th>Permission</th><th>Why</th></tr>
+    <tr><td>Read SMS</td><td>Only if you turn on Bank SMS. Finds bank, card and UPI transactions on the phone. Messages are never uploaded.</td></tr>
+    <tr><td>Fingerprint / biometrics</td><td>App lock, and unlocking your salary and analysis.</td></tr>
+    <tr><td>Notifications, run at startup, wake lock, vibrate</td><td>Bill and EMI reminders, scheduled on the phone, which survive a restart.</td></tr>
+    <tr><td>Google Play billing</td><td>The one-time ₹59 purchase, handled by Google Play.</td></tr>
+    <tr><td>Internet, network state</td><td>Used only by Google Play to confirm your purchase. Kofra has no servers and sends none of your data.</td></tr>
+    <tr><td>Detect screenshots</td><td>Added by the library behind Hide screen. Kofra does not watch for screenshots.</td></tr>
+    <tr><td>Play install referrer</td><td>Added by a Google library. Kofra does not use it.</td></tr>
+  </table>
+</section>
+
+<section id="pricing">
+  <p class="eyebrow">Pricing</p>
+  <h2>₹59, once.</h2>
+  <p>Every feature free for 7 days. After that, one purchase through Google Play unlocks Kofra for good on your Google account. No subscription, no ads, no upsells. If you don't buy, your data stays on your phone and you can still export it.</p>
+</section>
+
+<section id="faq">
+  <p class="eyebrow">FAQ</p>
+  <h2>Questions</h2>
+  <details><summary>Why does Kofra need SMS access?</summary><p>Only if you turn on Bank SMS. Kofra reads your inbox on the phone to find bank, card and UPI transactions, keeps only those, and asks you to approve each one. Without it, you can add everything by hand.</p></details>
+  <details><summary>What happens when I change phones?</summary><p>Export a backup in Settings, move the file to your new phone, install Kofra and tap Restore. Your purchase comes with your Google account.</p></details>
+  <details><summary>What if I don't pay after 7 days?</summary><p>Kofra stops opening its screens and asks you to unlock it. Your data isn't deleted, and you can still export it.</p></details>
+  <details><summary>Can I get a refund?</summary><p>Purchases go through Google Play, so refunds follow Google Play's policy. You can also email us.</p></details>
+  <details><summary>Is there an iPhone version?</summary><p>Not yet. iPhones don't let apps read SMS, so Kofra is Android-only for now.</p></details>
+  <details><summary>Does Kofra give financial advice?</summary><p>No. Its plans and summaries are calculations from your own numbers. See our <a href="terms.html">terms</a>.</p></details>
+</section>
+
+<section>
+  <h2>Support</h2>
+  <p>Questions or problems: <a href="mailto:com.tevanza@gmail.com">com.tevanza@gmail.com</a></p>
+</section>
 </main>
 <footer>
-  © 2026 Tevanza · <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms</a> · <a href="mailto:com.tevanza@gmail.com">com.tevanza@gmail.com</a>
+  © 2026 Tevanza · <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms</a> · <a href="mailto:com.tevanza@gmail.com">com.tevanza@gmail.com</a><br>
+  This website has no cookies, analytics or tracking.
 </footer>
 </body>
 </html>

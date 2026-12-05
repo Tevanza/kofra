@@ -46,3 +46,50 @@ section { margin-top: 72px; }
   .hero h1 { font-size: 2.1rem; }
   .shot { max-width: 260px; }
 }
+/* v3: iso glow. Screens sit on a faint isometric grid, tilted in 3D, lit by a marigold glow. */
+body { position: relative; overflow-x: hidden; }
+body::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 1100px; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(600px 420px at 72% 260px, rgba(242,181,68,.16), transparent 70%),
+    repeating-linear-gradient(30deg, rgba(154,164,184,.07) 0 1px, transparent 1px 36px),
+    repeating-linear-gradient(150deg, rgba(154,164,184,.07) 0 1px, transparent 1px 36px);
+  -webkit-mask-image: linear-gradient(#000 40%, transparent); mask-image: linear-gradient(#000 40%, transparent); }
+.hero > .shot, .feature > .shot {
+  transform: perspective(1800px) rotateX(16deg) rotateY(-24deg) rotateZ(5deg);
+  box-shadow: 0 0 0 1px var(--line), 24px 40px 70px -24px rgba(0,0,0,.7), 0 0 90px -10px rgba(242,181,68,.28);
+  transition: transform .5s ease, box-shadow .5s ease; }
+.feature:nth-of-type(odd) > .shot { transform: perspective(1800px) rotateX(16deg) rotateY(24deg) rotateZ(-5deg); }
+.hero > .shot:hover, .feature > .shot:hover { transform: none; box-shadow: 0 0 0 1px var(--line), 0 0 110px -10px rgba(242,181,68,.4); }
+.btn { box-shadow: 0 0 32px -6px rgba(242,181,68,.55); }
+.steps .card { position: relative; transition: border-color .3s, box-shadow .3s; }
+.steps .card:hover { border-color: rgba(242,181,68,.5); box-shadow: 0 0 40px -12px rgba(242,181,68,.45); }
+@media (max-width: 760px) {
+  .hero > .shot, .feature > .shot, .feature:nth-of-type(odd) > .shot { transform: perspective(1400px) rotateX(10deg) rotateY(-12deg) rotateZ(2deg); }
+}
+@media (prefers-reduced-motion: reduce) { .hero > .shot, .feature > .shot, .steps .card { transition: none; } }
+/* v3 motion: CSS only, no scripts. Uses translate/scale so it stacks on the iso tilt. */
+@keyframes float { 50% { translate: 0 -12px; } }
+@keyframes glow { 50% { box-shadow: 0 0 46px -4px rgba(242,181,68,.75); } }
+@keyframes rise { from { opacity: 0; translate: 0 60px; scale: .94; } }
+@keyframes fadein { from { opacity: 0; translate: 0 -6px; } }
+.hero > .shot { animation: float 6s ease-in-out infinite; }
+.btn { animation: glow 3.2s ease-in-out infinite; }
+details[open] p { animation: fadein .35s ease-out; }
+summary { list-style: none; position: relative; padding-right: 28px; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; position: absolute; right: 0; top: -2px; color: var(--accent); font-size: 1.3rem; transition: rotate .25s; }
+details[open] summary::after { rotate: 45deg; }
+/* Scroll reveal only where the browser supports it; elsewhere everything is simply shown. */
+@supports (animation-timeline: view()) {
+  .feature > .shot, .feature-text, .steps .card, section > h2, table, details {
+    animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 70%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+/* Privacy animation: iso-glow figure in its own page (privacy-figure.html). */
+.vault { margin: 28px auto 32px; max-width: 760px; }
+.vault iframe { display: block; width: 100%; aspect-ratio: 4 / 3.5; border: 0; background: var(--bg); }
+.vault figcaption { text-align: center; color: var(--muted); font-size: 15px; margin-top: 6px; }
+@media (max-width: 760px) { .vault iframe { aspect-ratio: 9 / 10; } }
+.vault .credit { font-size: 11px; color: var(--muted); opacity: .6; text-decoration: none; letter-spacing: .04em; }
